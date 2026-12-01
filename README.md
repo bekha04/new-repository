@@ -2,4 +2,7 @@
 <<<<<<< HEAD
 # new-repository
 =======
->>>>>>> 71d7015 (first commit)
+#Lesson 13
+# homework
+>>>>>>> 8933fd36f2acdf1e12321c751e8e2e0f174758be
+# homeworks
